@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GEN-Z STORE | The Future of Streetwear</title>
+    <meta name="description" content="Shop the latest cutting-edge streetwear drops at Gen-Z Store.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=Syne:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="noise-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="#" class="nav-link">SHOP</a>
+            <a href="#" class="nav-link">ABOUT</a>
+        </div>
+        <div class="brand">
+            <h1>GEN-Z STORE</h1>
+        </div>
+        <div class="nav-right">
+            <a href="#" class="nav-link">ACCOUNT</a>
+            <button class="cart-btn" id="cartBtn">CART (0)</button>
+        </div>
+    </nav>
+
+    <!-- Marquee Banner -->
+    <div class="marquee-container">
+        <div class="marquee-content">
+            <span>DROP 001 // OUT NOW</span>
+            <span>★</span>
+            <span>LIMITED EDITION</span>
+            <span>★</span>
+            <span>FREE SHIPPING WORLDWIDE</span>
+            <span>★</span>
+            <span>DROP 001 // OUT NOW</span>
+            <span>★</span>
+            <span>LIMITED EDITION</span>
+            <span>★</span>
+            <span>FREE SHIPPING WORLDWIDE</span>
+            <span>★</span>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div id="threejs-container"></div>
+        <div class="hero-content">
+            <h2 class="hero-title">WEAR<br><span class="outline-text">THE FUTURE</span></h2>
+            <p class="hero-subtitle">Unapologetic aesthetic for the new generation.</p>
+            <button class="primary-btn">EXPLORE COLLECTION</button>
+        </div>
+        <div class="hero-image-container">
+            <div class="image-wrapper">
+                <img src="assets/hero.png" alt="Gen-Z Store Hero T-Shirt" class="hero-img">
+                <div class="glitch-effect"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Product Grid Section -->
+    <section class="products-section">
+        <div class="section-header">
+            <h3>LATEST DROPS</h3>
+            <div class="filter-pills">
+                <button class="pill active">ALL</button>
+                <button class="pill">OVERSIZED</button>
+                <button class="pill">GRAPHIC</button>
+            </div>
+        </div>
+
+        <div class="product-grid">
+            <!-- Product Card 1 -->
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="assets/tshirt1.png" alt="Cyber Void T-Shirt">
+                    <div class="quick-add">
+                        <button class="size-btn">S</button>
+                        <button class="size-btn">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4 class="product-name">CYBER VOID TEE</h4>
+                    <span class="product-price">$45.00</span>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="assets/tshirt2.png" alt="Y2K Chrome Star T-Shirt">
+                    <div class="quick-add">
+                        <button class="size-btn">S</button>
+                        <button class="size-btn">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4 class="product-name">Y2K CHROME STAR</h4>
+                    <span class="product-price">$40.00</span>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="assets/tshirt3.png" alt="Brutalist Core T-Shirt">
+                    <div class="quick-add">
+                        <button class="size-btn">S</button>
+                        <button class="size-btn">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4 class="product-name">BRUTALIST CORE</h4>
+                    <span class="product-price">$50.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h2 class="footer-logo">GEN-Z STORE</h2>
+            <div class="footer-links">
+                <a href="#">INSTAGRAM</a>
+                <a href="#">TIKTOK</a>
+                <a href="#">TWITTER</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 GEN-Z STORE. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Hype Game Widget -->
+    <div class="hype-widget" id="hypeWidget">
+        <div class="hype-header">UNLOCK 10% OFF!</div>
+        <div class="hype-subtitle">MASH THE BUTTON FAST</div>
+        <div class="hype-bar-container">
+            <div class="hype-bar" id="hypeBar"></div>
+        </div>
+        <button class="hype-btn" id="hypeBtn">SPAM CLICK ME!</button>
+        <div class="hype-reward" id="hypeReward" style="display: none;">CODE: <span class="accent-pink">GENZ10</span>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
